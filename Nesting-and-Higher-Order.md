@@ -8,4 +8,4 @@ Higher Order functions or methods are basically one of the below two:
 ### Currying
 
 Currying divides parameters into groups to allows to fix on particular group of interest.
-`F(x, y, z) = G( H(x, y), z)`
+> `F(x, y, z) = G( H(x, y), z)`
